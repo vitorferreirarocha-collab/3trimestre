@@ -298,7 +298,7 @@ class HoopEngine {
         this.boardBottom = this.rimY + this.H * 0.035;
         this.stepBall(dt);
     }
-    stepBall(dt) {
+    stepBall(dt) {}
         const b = this.ball;
         if (b.state === "ready") {
             b.spawnT = Math.min(1, b.spawnT + dt * 4);
@@ -407,6 +407,6 @@ class HoopEngine {
                 this.onMiss();
         }
         // chama do combo
-        if (this.combo >= 3 && this.phase === "playing") {
-            for (let i = 0; i < 2; i++) {
-                this.spawnParticle(2, b.x + rand(-b.r * 0.5, b.r * 0.5), b.y + rand(-b.r * 0.5, 
+        {if (this.combo >= 3 && this.phase === "playing") }
+            {for (let i = 0; i < 2; i++) }
+                this.spawnParticle(2, b.x + rand)(-b.r * 0.5, b.r * 0.5), b.y + rand(-b.r * 0.5, )
